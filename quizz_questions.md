@@ -7,4 +7,6 @@
 [[Quiz 7|quiz_7.md]]
 [[Quiz 8|quiz_8.md]]
 [[Quiz 9|quiz_9.md]]
-[[Quiz 10|quiz_10.md]  
+[[Quiz 10|quiz_10.md]]
+
+
