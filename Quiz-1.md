@@ -1,5 +1,3 @@
-**Quiz 1**
-
 1. A signal generator generates two AC signals:
 
         V1 = Vx sin(2πft)
