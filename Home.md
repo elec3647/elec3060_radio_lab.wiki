@@ -1,6 +1,5 @@
 Welcome to the Auburn's ELEC 3060 Course Page!
 * [[Syllabus|syllabus]]
-* [[Quizzes|quizzes]]
-* [[Projects|projects]]
+* [[Quizz Questions|quizzes]]
+* [[Project Requirements|project_requirements]]
 * [[Ethics|ethics]]
-* [[Final Project|final_project]]
